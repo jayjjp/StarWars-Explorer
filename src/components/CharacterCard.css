@@ -1,0 +1,40 @@
+.character-card {
+    background-color: var(--card-bg);
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: border-color 0.3s ease;
+}
+
+.character-card:hover {
+    border-color: var(--primary);
+}
+
+.character-card h3 {
+    font-size: 1.25rem;
+    color: var(--text-main);
+    text-align: center;
+    z-index: 1;
+}
+
+.card-decoration {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background-color: var(--primary);
+    opacity: 0.3;
+    transition: opacity 0.3s ease;
+}
+
+.character-card:hover .card-decoration {
+    opacity: 1;
+}
