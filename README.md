@@ -1,5 +1,7 @@
 # Star Wars Character Explorer
 
+*This project was developed with the assistance of AI, which was used to build the frontend components and generate this README documentation.*
+
 A modern, responsive web application built with the MERN stack (React JS) that allows users to explore characters from the Star Wars universe using the [SWAPI](https://swapi.dev/) RESTful API.
 
 ## 🚀 Features
@@ -50,22 +52,10 @@ This project was built with specific evaluation parameters in mind:
 
 Welcome, fellow Rebel! Here's how you can contribute to this project:
 
-### Project Structure
-- `src/models/`: Contains the `Character` class. Add new data transformation logic here.
-- `src/services/`: API interaction logic. Keep `SwapiService` as the single source of truth for external calls.
-- `src/hooks/`: Custom React hooks for shared logic.
-- `src/components/`: Modular UI components. Each component should have its own `.jsx` and `.css` file.
-- `src/style.css`: Global design tokens and base styles.
-
-
 ### Contribution Process
 1. Create a feature branch: `git checkout -b feature/your-feature-name`
 2. Commit your changes: `git commit -m "Added some feature"`
 3. Push to the branch: `git push origin feature/your-feature-name`
 4. Open a Pull Request.
 
-## 📄 License
-This project is open-source and free to use.
 
----
-*May the Force be with your code!*
